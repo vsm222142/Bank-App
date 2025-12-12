@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bank Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+            background-image: url("https://media.istockphoto.com/id/2199565542/photo/senior-couple-meeting-with-financial-advisor-stock-photo.jpg?s=2048x2048&w=is&k=20&c=EIXt_5idyoC_F1JvUWnP8LRsWlKtd2I1YQ-kWsNbvLI=");
+            background-repeat: no-repeat;
+            background-size: cover;
+
+        }
+    </style>
+</head>
+
+<body>
+    <div class="main">
+        <h1>Bank of India</h1>
+        <h3 id="output1"></h3>
+        <a href="index.html"><input style="padding: 10px 20px;" type="button" value="Logout"></a>
+        <br>
+        <form class="amount1">
+            <label style="font-weight: bold;">Enter Amount</label>
+            <input type="number" id="amount">
+            <br>
+
+            <input type="button" value="Credit" onclick="credit()">
+            <input type="button" value="Debit" onclick="debit()">
+            <input type="button" value="Show Balance" onclick="show_balanace()">
+            <input type="reset" value="Clear">
+
+        </form>
+
+        <h1 id="output"></h1>
+
+    </div>
+
+    <script src="bankApp.js">
+
+    </script>
+
+</body>
+
+</html>
